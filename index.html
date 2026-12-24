@@ -54,7 +54,7 @@ nav a:hover{color:var(--cyan)}
 .step:nth-of-type(even)>img{order:-1}
 .step div{display:grid;gap:12px}
 .step p{color:var(--soft)}
-.step img{justify-self:center;border-radius:6px;box-shadow:0 26px 60px #0009;max-height:620px;width:auto}
+.step img{justify-self:center;border-radius:6px;box-shadow:0 26px 60px #0009;width:min(100%,calc(620px*var(--r)))}
 .towns{padding-block:clamp(56px,7vw,104px) 0;background:var(--deep)}
 .towns .in{display:grid;gap:14px;width:calc(100% - 2*max(5vw,18px))}
 .towns .in p{color:var(--soft)}
@@ -102,16 +102,16 @@ footer img{width:150px}
 <main>
 <section class="play band" id="play"><div class="in">
 <h2>Five minutes between classes is enough</h2>
-<section class="step"><div><h3>Pick a call</h3><p>The town runs itself. Ambulances roll, traffic pulls over, and the dispatch board fills up. Jump into a call when you feel like it, and jump out when you need to go. Your place is kept.</p></div><img src="img/board.webp" alt="The dispatch board with two calls waiting, each with a Jump in button" loading="lazy"></section>
-<section class="step"><div><h3>Work it from scene to hospital</h3><p>Questions follow the patient: on scene, during transport, then at the hospital. You will choose one answer, choose several, sort findings, and put steps in order.</p></div><img src="img/order.webp" alt="A question asking you to put the steps of a patient refusal in a sensible order" loading="lazy"></section>
-<section class="step"><div><h3>Learn from a miss right away</h3><p>A wrong answer shows the right one and explains why. The question comes back later with its own call, so you get another look at it in context.</p></div><img src="img/why.webp" alt="Feedback after a wrong answer, showing the right answer, the reason and a clinical pearl" loading="lazy"></section>
+<section class="step"><div><h3>Pick a call</h3><p>The town runs itself. Ambulances roll, traffic pulls over, and the dispatch board fills up. Jump into a call when you feel like it, and jump out when you need to go. Your place is kept.</p></div><img src="img/board.webp" width="741" height="797" style="--r:0.9297" alt="The dispatch board with two calls waiting, each with a Jump in button" loading="lazy"></section>
+<section class="step"><div><h3>Work it from scene to hospital</h3><p>Questions follow the patient: on scene, during transport, then at the hospital. You will choose one answer, choose several, sort findings, and put steps in order.</p></div><img src="img/order.webp" width="1300" height="1342" style="--r:0.9687" alt="A question asking you to put the steps of a patient refusal in a sensible order" loading="lazy"></section>
+<section class="step"><div><h3>Learn from a miss right away</h3><p>A wrong answer shows the right one and explains why. The question comes back later with its own call, so you get another look at it in context.</p></div><img src="img/why.webp" width="1300" height="1387" style="--r:0.9373" alt="Feedback after a wrong answer, showing the right answer, the reason and a clinical pearl" loading="lazy"></section>
 </div></section>
 <section class="towns" id="towns">
 <div class="in"><h2>Three towns to work in</h2><p>Each has its own streets, hospitals and stations, in summer or winter, by day or by night.</p></div>
 <div class="trio">
-<figure><img src="img/coral.webp" alt="Coral Haven by day, with pale hotels, green blocks and a marina" loading="lazy"><figcaption><h3>Coral Haven</h3><p>Coastal town with beach hotels and a harbor</p></figcaption></figure>
-<figure><img src="img/silver.webp" alt="Silver Ridge on a snowy night, with lit houses and a tall lit tree" loading="lazy"><figcaption><h3>Silver Ridge</h3><p>Mountain town with a brick main street and ski lodges</p></figcaption></figure>
-<figure><img src="img/lake.webp" alt="Downtown Lakemont by day, with stone and copper Art Deco towers" loading="lazy"><figcaption><h3>Lakemont</h3><p>Midwest city with Art Deco towers on a river</p></figcaption></figure>
+<figure><img src="img/coral.webp" width="1800" height="1130" alt="Coral Haven by day, with pale hotels, green blocks and a marina" loading="lazy"><figcaption><h3>Coral Haven</h3><p>Coastal town with beach hotels and a harbor</p></figcaption></figure>
+<figure><img src="img/silver.webp" width="1800" height="1130" alt="Silver Ridge on a snowy night, with lit houses and a tall lit tree" loading="lazy"><figcaption><h3>Silver Ridge</h3><p>Mountain town with a brick main street and ski lodges</p></figcaption></figure>
+<figure><img src="img/lake.webp" width="1800" height="1130" alt="Downtown Lakemont by day, with stone and copper Art Deco towers" loading="lazy"><figcaption><h3>Lakemont</h3><p>Midwest city with Art Deco towers on a river</p></figcaption></figure>
 </div>
 </section>
 <section class="sky band"><div class="in"><h2>The weather changes the calls</h2><p>Rain, thunderstorms, fog, haze and snow roll through, or you can choose one and keep it. Heat emergencies come on hot, clear days. A lightning strike only comes in during a storm.</p></div></section>
