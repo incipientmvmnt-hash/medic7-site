@@ -64,6 +64,14 @@ nav a:hover{color:var(--cyan)}
 .trio figcaption{position:absolute;inset:auto 0 0;padding:90px clamp(18px,2.4vw,36px) 26px;background:linear-gradient(#070b1200,#070b12eb);display:grid;gap:6px}
 .sky{background:#0a5563}
 .sky .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px clamp(28px,6vw,96px);align-items:start}
+.phone{background:linear-gradient(var(--deep),var(--night));overflow:clip}
+.phone .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,96px);align-items:center}
+.phone .txt{display:grid;gap:16px}
+.phone .txt p{color:var(--soft)}
+.phone .txt p.now{color:var(--ice);font-weight:600}
+.duo{display:flex;justify-content:center;gap:clamp(12px,2vw,28px)}
+.duo img{width:min(46%,270px);border-radius:clamp(20px,2.6vw,34px);border:1px solid #ffffff2e;box-shadow:0 26px 60px #0009}
+.duo img+img{margin-top:clamp(28px,4vw,56px)}
 .levels .in{display:grid;gap:18px}
 .levels p{color:var(--soft)}
 .lv{display:grid;grid-template-columns:170px minmax(0,1fr) auto;gap:6px 24px;align-items:center;padding-block:20px;border-top:1px solid #ffffff24}
@@ -77,14 +85,14 @@ nav a:hover{color:var(--cyan)}
 footer{color:var(--soft);font-size:15px}
 footer .in{display:grid;gap:14px}
 footer img{width:150px}
-@media(max-width:760px){.step,.sky .in,.when .in{grid-template-columns:minmax(0,1fr)}.step:nth-of-type(even)>img{order:0}.trio{grid-template-columns:minmax(0,1fr)}.trio img{height:300px}.lv{grid-template-columns:minmax(0,1fr) auto}.lv i{grid-column:1/-1;grid-row:2}}
+@media(max-width:760px){.step,.sky .in,.when .in,.phone .in{grid-template-columns:minmax(0,1fr)}.step:nth-of-type(even)>img{order:0}.trio{grid-template-columns:minmax(0,1fr)}.trio img{height:300px}.lv{grid-template-columns:minmax(0,1fr) auto}.lv i{grid-column:1/-1;grid-row:2}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
 <header class="hero band" style="padding-block:22px 48px">
 <picture><source media="(max-width:760px)" srcset="img/hero-s.webp"><img src="img/hero.webp" width="2400" height="1506" alt="Lakemont at night in a thunderstorm: lit towers beside a river, with lightning striking near the ballpark" fetchpriority="high"></picture>
-<nav class="in"><span class="mark"><img src="img/wordmark.svg" alt="MEDIC7"><b>Beta</b></span><div><a href="#play">How it plays</a><a href="#towns">Towns</a><a href="#levels">Levels</a></div></nav>
+<nav class="in"><span class="mark"><img src="img/wordmark.svg" alt="MEDIC7"><b>Beta</b></span><div><a href="#play">How it plays</a><a href="#towns">Towns</a><a href="#levels">Levels</a><a href="#iphone">iPhone</a></div></nav>
 <div class="say in">
 <h1>Study for the National Registry one 911 call at a time</h1>
 <p>MEDIC7 is a study game for EMT, AEMT and Paramedic students. A town goes about its day, calls come in, and you jump into the ones you want.</p>
@@ -113,6 +121,13 @@ footer img{width:150px}
 <div class="lv" style="--c:#ff7a3c;--w:100%"><b>Paramedic</b><i></i><span>221 calls, 1,009 questions</span></div>
 <div class="lv" style="--c:#6fce74;--w:82.3%"><b>AEMT</b><i></i><span>194 calls, 830 questions</span></div>
 <div class="lv" style="--c:#f2c14e;--w:74.6%"><b>EMT</b><i></i><span>162 calls, 753 questions</span></div>
+</div></section>
+<section class="phone band" id="iphone"><div class="in">
+<div class="txt"><h2>MEDIC7 is coming to iPhone</h2>
+<p>We are building a lighter version made for your pocket. Take a call from the map of Lakemont, ride along to the scene, and work through the questions until handoff.</p>
+<p>Study at the EMT, AEMT or Paramedic level, with separate progress for each. No internet connection is needed to play.</p>
+<p class="now">In early testing now. There is no release date yet.</p></div>
+<div class="duo"><img src="img/phone-map-night.webp" width="640" height="1391" alt="The iPhone version: a map of Lakemont at night with calls marked on it, and the dispatch board below" loading="lazy"><img src="img/phone-drive-night.webp" width="640" height="1391" alt="The iPhone version: an ambulance leaving the station at night with its lights on" loading="lazy"></div>
 </div></section>
 <section class="when band"><div class="in"><h2>When can I play?</h2><div><p>MEDIC7 is in beta. It is still being built and tested, and EMS providers have not reviewed its questions yet. They will before release. The download is not open yet. When it is, it will be here.</p><p>If you came for the scenario trainer that used to live at this address, this game is its new version.</p></div></div></section>
 </main>
