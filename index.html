@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>MEDIC7 (beta): National Registry study game</title>
+<meta name="description" content="MEDIC7 is a study game for the National Registry exam. Watch a living town, jump into 911 calls, and care for the patient from scene to hospital.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#070b12">
+<meta property="og:title" content="MEDIC7 (beta): study for the National Registry one 911 call at a time">
+<meta property="og:description" content="A living town, real call types, and questions that teach. For EMT, AEMT and Paramedic students.">
+<meta property="og:image" content="https://www.medic7.co/share.jpg">
+<meta property="og:url" content="https://www.medic7.co/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://www.medic7.co/">
+<link rel="icon" href="img/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="manifest" href="manifest.json">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600&family=Josefin+Sans:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--night:#070b12;--deep:#0c2430;--ice:#dff7fc;--soft:#b3c7d0;--cyan:#41e2f2;--hot:#ff7a3c}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;background:var(--night);color:var(--ice);font:17px/1.6 Barlow,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:"Josefin Sans","Century Gothic",Futura,sans-serif;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(34px,5.2vw,60px);font-weight:700}
+h2{font-size:clamp(29px,3.8vw,46px);font-weight:700}
+h3{font-size:25px;font-weight:600}
+p{margin:0;max-width:62ch}
+a{color:var(--cyan)}
+a:focus-visible{outline:3px solid var(--hot);outline-offset:4px}
+.band{padding-block:clamp(56px,7vw,104px);padding-left:max(5vw,18px,env(safe-area-inset-left,0px));padding-right:max(5vw,18px,env(safe-area-inset-right,0px))}
+.in{max-width:1240px;margin-inline:auto}
+.hero{position:relative;min-height:min(92svh,900px);display:flex;flex-direction:column;justify-content:space-between;gap:48px;padding-block:22px clamp(36px,5vw,64px);isolation:isolate}
+.hero picture{position:absolute;inset:0;z-index:-2}
+.hero picture img{width:100%;height:100%;object-fit:cover;object-position:30% 20%}
+.hero::after{content:"";position:absolute;inset:0 0 -2px;z-index:-1;background:linear-gradient(#070b12b8,#070b1200 22%,#070b1259 40%,#070b12e6 76%,#070b12 98%)}
+nav{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;width:100%}
+nav img{width:clamp(136px,16vw,196px)}
+.mark{display:flex;align-items:center;gap:14px}.mark b{background:var(--cyan);color:#04181c;font-size:15px;line-height:1;padding:7px 12px;clip-path:polygon(6px 0,calc(100% - 6px) 0,100% 6px,100% calc(100% - 6px),calc(100% - 6px) 100%,6px 100%,0 calc(100% - 6px),0 6px)}
+nav div{display:flex;gap:4px 26px}
+nav a{color:var(--ice);text-decoration:none;font-weight:600;min-height:44px;display:inline-flex;align-items:center}
+nav a:hover{color:var(--cyan)}
+.say{display:grid;gap:20px;width:100%}
+.say h1{max-width:17ch}
+.say p{font-size:19px;max-width:54ch}
+.go{display:flex;flex-wrap:wrap;gap:14px 24px;align-items:center;margin-top:6px}
+.btn{background:var(--hot);color:#1a0a03;font-weight:600;text-decoration:none;padding:14px 28px;clip-path:polygon(12px 0,calc(100% - 12px) 0,100% 12px,100% calc(100% - 12px),calc(100% - 12px) 100%,12px 100%,0 calc(100% - 12px),0 12px)}
+.btn:hover{background:#ff935f}
+.play{background:linear-gradient(var(--night),var(--deep))}
+.step{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,5vw,80px);align-items:center;margin-top:clamp(44px,6vw,84px)}
+.step:nth-of-type(even)>img{order:-1}
+.step div{display:grid;gap:12px}
+.step p{color:var(--soft)}
+.step img{justify-self:center;border-radius:6px;box-shadow:0 26px 60px #0009;max-height:620px;width:auto}
+.towns{padding-block:clamp(56px,7vw,104px) 0;background:var(--deep)}
+.towns .in{display:grid;gap:14px;width:calc(100% - 2*max(5vw,18px))}
+.towns .in p{color:var(--soft)}
+.trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:clamp(28px,4vw,52px)}
+.trio figure{margin:0;position:relative}
+.trio img{width:100%;height:clamp(340px,44vw,600px);object-fit:cover}
+.trio figcaption{position:absolute;inset:auto 0 0;padding:90px clamp(18px,2.4vw,36px) 26px;background:linear-gradient(#070b1200,#070b12eb);display:grid;gap:6px}
+.sky{background:#0a5563}
+.sky .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px clamp(28px,6vw,96px);align-items:start}
+.levels .in{display:grid;gap:18px}
+.levels p{color:var(--soft)}
+.lv{display:grid;grid-template-columns:170px minmax(0,1fr) auto;gap:6px 24px;align-items:center;padding-block:20px;border-top:1px solid #ffffff24}
+.lv:first-of-type{margin-top:18px}
+.lv i{display:block;height:16px;background:var(--c);width:var(--w)}
+.lv b{font:600 26px/1 "Josefin Sans","Century Gothic",sans-serif}
+.lv span{color:var(--ice);font-variant-numeric:tabular-nums}
+.when{background:#ff7a3c;color:#1a0a03}
+.when .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px clamp(28px,6vw,96px)}
+.when p+p{margin-top:12px}
+footer{color:var(--soft);font-size:15px}
+footer .in{display:grid;gap:14px}
+footer img{width:150px}
+@media(max-width:760px){.step,.sky .in,.when .in{grid-template-columns:minmax(0,1fr)}.step:nth-of-type(even)>img{order:0}.trio{grid-template-columns:minmax(0,1fr)}.trio img{height:300px}.lv{grid-template-columns:minmax(0,1fr) auto}.lv i{grid-column:1/-1;grid-row:2}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="hero band" style="padding-block:22px 48px">
+<picture><source media="(max-width:760px)" srcset="img/hero-s.webp"><img src="img/hero.webp" width="2400" height="1506" alt="Lakemont at night in a thunderstorm: lit towers beside a river, with lightning striking near the ballpark" fetchpriority="high"></picture>
+<nav class="in"><span class="mark"><img src="img/wordmark.svg" alt="MEDIC7"><b>Beta</b></span><div><a href="#play">How it plays</a><a href="#towns">Towns</a><a href="#levels">Levels</a></div></nav>
+<div class="say in">
+<h1>Study for the National Registry one 911 call at a time</h1>
+<p>MEDIC7 is a study game for EMT, AEMT and Paramedic students. A town goes about its day, calls come in, and you jump into the ones you want.</p>
+<div class="go"><a class="btn" href="#play">See how it plays</a><span>In beta. The download is not open yet.</span></div>
+</div>
+</header>
+<main>
+<section class="play band" id="play"><div class="in">
+<h2>Five minutes between classes is enough</h2>
+<section class="step"><div><h3>Pick a call</h3><p>The town runs itself. Ambulances roll, traffic pulls over, and the dispatch board fills up. Jump into a call when you feel like it, and jump out when you need to go. Your place is kept.</p></div><img src="img/board.webp" alt="The dispatch board with two calls waiting, each with a Jump in button" loading="lazy"></section>
+<section class="step"><div><h3>Work it from scene to hospital</h3><p>Questions follow the patient: on scene, during transport, then at the hospital. You will choose one answer, choose several, sort findings, and put steps in order.</p></div><img src="img/order.webp" alt="A question asking you to put the steps of a patient refusal in a sensible order" loading="lazy"></section>
+<section class="step"><div><h3>Learn from a miss right away</h3><p>A wrong answer shows the right one and explains why. The question comes back later with its own call, so you get another look at it in context.</p></div><img src="img/why.webp" alt="Feedback after a wrong answer, showing the right answer, the reason and a clinical pearl" loading="lazy"></section>
+</div></section>
+<section class="towns" id="towns">
+<div class="in"><h2>Three towns to work in</h2><p>Each has its own streets, hospitals and stations, in summer or winter, by day or by night.</p></div>
+<div class="trio">
+<figure><img src="img/coral.webp" alt="Coral Haven by day, with pale hotels, green blocks and a marina" loading="lazy"><figcaption><h3>Coral Haven</h3><p>Coastal town with beach hotels and a harbor</p></figcaption></figure>
+<figure><img src="img/silver.webp" alt="Silver Ridge on a snowy night, with lit houses and a tall lit tree" loading="lazy"><figcaption><h3>Silver Ridge</h3><p>Mountain town with a brick main street and ski lodges</p></figcaption></figure>
+<figure><img src="img/lake.webp" alt="Downtown Lakemont by day, with stone and copper Art Deco towers" loading="lazy"><figcaption><h3>Lakemont</h3><p>Midwest city with Art Deco towers on a river</p></figcaption></figure>
+</div>
+</section>
+<section class="sky band"><div class="in"><h2>The weather changes the calls</h2><p>Rain, thunderstorms, fog, haze and snow roll through, or you can choose one and keep it. Heat emergencies come on hot, clear days. A lightning strike only comes in during a storm.</p></div></section>
+<section class="levels band" id="levels"><div class="in">
+<h2>Questions follow your level</h2>
+<p>Content is aligned with the published test plans. Choose your level and the calls and questions change with it.</p>
+<div class="lv" style="--c:#ff7a3c;--w:100%"><b>Paramedic</b><i></i><span>221 calls, 1,009 questions</span></div>
+<div class="lv" style="--c:#6fce74;--w:82.3%"><b>AEMT</b><i></i><span>194 calls, 830 questions</span></div>
+<div class="lv" style="--c:#f2c14e;--w:74.6%"><b>EMT</b><i></i><span>162 calls, 753 questions</span></div>
+</div></section>
+<section class="when band"><div class="in"><h2>When can I play?</h2><div><p>MEDIC7 is in beta. It is still being built and tested, and EMS providers have not reviewed its questions yet. They will before release. The download is not open yet. When it is, it will be here.</p><p>If you came for the scenario trainer that used to live at this address, this game is its new version.</p></div></div></section>
+</main>
+<footer class="band"><div class="in"><img src="img/wordmark.svg" alt="MEDIC7"><p>Not affiliated with or endorsed by the National Registry of EMTs.</p><p>MEDIC7 is a study aid. It does not replace your course, your medical director or your local protocols.</p></div></footer>
+<script>
+// The old trainer kept an offline copy of itself: take that away, so that everyone sees this page.
+if('serviceWorker' in navigator)navigator.serviceWorker.getRegistrations().then(r=>r.forEach(x=>x.unregister())).catch(()=>{});
+</script>
+</body>
+</html>
